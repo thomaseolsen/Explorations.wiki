@@ -6,4 +6,4 @@ A journey through different languages, exploring other ways of doing the same th
 * [[Linked Lists|Linked Lists]]
 
 ## Errata
-* [[Methodologies|Methodologies]]
+* [[Methodology|Methodology]]
