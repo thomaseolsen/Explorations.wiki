@@ -1,0 +1,4 @@
+- [ ] Flesh out dependencies in the Compilers list.
+- [ ] Create new page for Compilers list.
+- [ ] Create new page for individual languages.
+- [ ] Create new page for individual comparisons (Hello World, Linked List, to start).
