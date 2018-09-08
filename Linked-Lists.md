@@ -1,1 +1,34 @@
-Will contain linked list details
+## Ada
+
+
+## C++
+
+
+## C#
+
+
+## COBOL
+
+
+## D
+
+
+## Fortran
+
+
+## Go
+
+
+## Java
+
+
+## Objective-C
+
+
+## Pascal
+
+
+## Python
+
+
+## Ruby
